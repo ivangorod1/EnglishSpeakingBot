@@ -1,0 +1,18 @@
+{
+  "general": [
+    "Describe a place where you feel relaxed. Why?",
+    "Do you prefer studying alone or with others? Explain.",
+    "What technology has most improved your life? How?"
+  ],
+  "Education": [
+    "Talk about a teacher who influenced you.",
+    "Should schools use more technology? Why or why not?"
+  ],
+  "Technology": [
+    "How has AI changed the way people learn languages?",
+    "What are the risks of social media for teenagers?"
+  ],
+  "Travel": [
+    "Describe your ideal weekend trip and why you chose it."
+  ]
+}

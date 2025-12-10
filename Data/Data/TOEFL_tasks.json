@@ -1,0 +1,18 @@
+{
+  "task1": [
+    "Do you agree or disagree with the following statement? It is better to study alone than with a group. Use details and examples.",
+    "Some people prefer to take risks, others prefer a stable routine. Which do you prefer and why?"
+  ],
+  "task2": [
+    {
+      "reading": "The university plans to extend library hours until midnight to support students during exam periods.",
+      "listening": "A student supports the plan because many people study late and the library is a quiet, safe place after dorms become noisy.",
+      "question": "Summarize the student’s opinion and explain how it relates to the announcement."
+    },
+    {
+      "reading": "Campus will introduce a bicycle-sharing program to reduce traffic and parking problems.",
+      "listening": "A student is skeptical, worrying about maintenance and that most students live too far to bike.",
+      "question": "Explain the student’s view and how it relates to the new policy."
+    }
+  ]
+}

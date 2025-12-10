@@ -1,0 +1,26 @@
+{
+  "image_prompts": [
+    "Prepare to speak about the image below.",
+    "You will have 90 seconds to speak."
+  ],
+  "speaking_questions": [
+    "What is a helpful habit you developed recently? Explain why it helps.",
+    "Describe a person you admire and explain what you learned from them.",
+    "Do you prefer living in a big city or a small town? Explain your choice."
+  ],
+  "read_then_speak": [
+    "Technology connects people across the world, but it also changes how we form close relationships.",
+    "Volunteering helps communities and teaches valuable skills that are difficult to learn in classrooms.",
+    "Healthy routines, such as regular sleep and exercise, improve focus and long-term memory."
+  ],
+  "listen_then_speak": [
+    "Your friend wants to start studying a new language but worries about time. Give advice and share two strategies that worked for you.",
+    "A classmate is stressed about an exam next week. Explain how they can manage stress and prepare effectively.",
+    "Your coworker hesitates to present in English. Encourage them and suggest two practical ways to practice speaking."
+  ],
+  "interview_prompts": [
+    "Tell me about a challenging goal you set and how you tried to achieve it.",
+    "Describe a time when you helped someone solve a problem. What did you learn?",
+    "What would you like to study in the future, and how will it impact your life?"
+  ]
+}
